@@ -1,1 +1,3 @@
-Welcome to the grunt-contrib-jasmine wiki!
+
+### Using grunt-contrib-jasmine templates
+- [Jasmine-Templates documentation](Jasmine-Templates)
