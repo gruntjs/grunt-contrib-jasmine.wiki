@@ -21,7 +21,7 @@ var template = __dirname + '/my_template.tmpl';
 
 exports.process = function(grunt, task, context) {
   var source = grunt.file.read(template);
-  return grunt.util._.template(source, context);
+  return grunt.util._.template(source)(context);
 };
 ```
 
@@ -43,7 +43,7 @@ exports.process = function(grunt, task, context) {
 
   task.copyTempFile(myLibrary, 'myLibrary.js');
   var source = grunt.file.read(template);
-  return grunt.util._.template(source, context);
+  return grunt.util._.template(source)(context);
 };
 ```
 
