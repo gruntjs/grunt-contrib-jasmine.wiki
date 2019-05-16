@@ -57,7 +57,7 @@ This file can now be referred to in your template, e.g.
 
 Writes `contents` to a file placed into the temporary directory.
 
-### eventDispatcher:EventEmitter
+### eventDispatcher:EventEmitter _(Proposed)_
 
 An `EventEmitter` instance that contains all events invoked through `window.sendMessage` inside the sandbox. Templates can send and receive custom messages by properly setting up the template and hooking listeners here.
 
